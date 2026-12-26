@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
-import { site } from './config/siteConfig'
+import { site } from './siteConfig'
 import { langs, words } from './i18n'
-import { samples, reply } from './voice/voiceEngine'
-import { Home, Tests, Book, Reports, Contact } from './components/Pages'
+import { samples, reply } from './voiceEngine'
+import { Home, Tests, Book, Reports, Contact } from './Pages'
 
 const pages = { home: Home, tests: Tests, book: Book, reports: Reports, contact: Contact }
 
